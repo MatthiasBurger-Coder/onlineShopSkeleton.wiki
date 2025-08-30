@@ -1,7 +1,7 @@
 - [[Home]]
   - [[Feature]]
     - [[State Management]]
-  - Profile
+  - [[Profile]]
     - [[Matthias Burger]]
   - Misc 
     - [[Unterverzeichnisse]]
