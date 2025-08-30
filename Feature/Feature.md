@@ -4,3 +4,6 @@
 - **Immutable Data Structures**: Using Java records for clean, immutable domain models
 - **Dependency Injection**: Leveraging Spring Framework for flexible component wiring
 - **Process Pipeline**: Fluent API for building and executing processing pipelines
+
+## Subpages
+- [[Feature/The first Feature/The first Feature]]
