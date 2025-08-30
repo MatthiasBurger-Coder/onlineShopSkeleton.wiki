@@ -2,6 +2,10 @@
 
 Here is how to create subpages inside folders — either directly in the GitHub UI or via Git on your machine.
 
+Important concept:
+- GitHub Wiki does not create “real” filesystem subdirectories in the classic sense for navigation. Instead, you define a virtual structure by naming pages with slashes and linking to them (e.g., [[Section/Subpage]]). The wiki UI and sidebar will reflect this structure symmetrically.
+- URLs are slugified: spaces usually become hyphens in the page URL. For example, a page titled "Feature/The first Feature/The first Feature" can appear as /wiki/Feature-The-first-Feature-The-first-Feature in the browser URL. Both link styles can be supported by providing pages with matching paths/titles.
+
 ## 1) In the GitHub UI
 - Go to the Wiki and click "New Page".
 - Use a title with a slash to define the folder structure, e.g.: `Guides/Setup` or `Section/Subpage`.
