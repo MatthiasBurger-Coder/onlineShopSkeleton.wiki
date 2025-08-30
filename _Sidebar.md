@@ -1,5 +1,5 @@
 - [[Home]]
-  - Feature
+  - [[Feature]]
     - [[State Management]]
   - Profile
     - [[Matthias Burger]]
