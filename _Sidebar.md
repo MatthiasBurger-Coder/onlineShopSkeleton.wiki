@@ -1,7 +1,7 @@
 - [[Home]]
-- [[Feature]]
+- Feature
   - [[Overview]]
     - [[State Management.md]]
-- [[Profile]]
-  - [[Matthias Burger]]
+- Profile
+  - [[Matthias Burger]] Matthias Burger
 - [[Misc/Unterverzeichnisse]]
