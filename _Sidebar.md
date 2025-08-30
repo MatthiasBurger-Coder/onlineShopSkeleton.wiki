@@ -1,5 +1,5 @@
 - [[Home]]
 - [[Feature/Feature]]
-  - [[Feature/The first Feature/The first Feature]]
+  - [[Feature/The-first-Feature/The-first-Feature]]
 - [[Profile]]
 - [[Misc/Unterverzeichnisse]]
