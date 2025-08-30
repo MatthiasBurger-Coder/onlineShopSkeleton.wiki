@@ -1,4 +1,4 @@
 - [[Home]]
 - [[Feature/Feature]]
-- [[Profile/Profile]]
+- [[Profile]]
 - [[Misc/Unterverzeichnisse]]
