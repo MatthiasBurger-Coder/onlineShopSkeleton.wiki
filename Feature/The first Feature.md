@@ -2,5 +2,5 @@
 
 This is an example subpage inside the Feature folder.
 
-- Parent page: [[Feature/Overview]]
+- Parent page: [[Overview]]
 - Back to [[Home]]

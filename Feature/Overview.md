@@ -6,5 +6,5 @@
 - **Process Pipeline**: Fluent API for building and executing processing pipelines
 
 ## Subpages
-- [[Feature/State Management.md|State Management]]
+- [[State Management]]
 - Back to [[Home]]

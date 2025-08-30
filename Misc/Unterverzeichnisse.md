@@ -35,3 +35,5 @@ Notes:
 - Create subpages/folders using a "title with slash": `Section/Subpage`.
 - Locally via Git: create folders + `.md` files and push.
 - Links: `[[Section/Subpage]]` or `[Text](Section/Subpage)`.
+ 
+Go back to [[Home]]
