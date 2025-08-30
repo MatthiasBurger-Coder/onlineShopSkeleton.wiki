@@ -1,3 +1,0 @@
-- [[Home]]
-- [[Unterverzeichnisse]]
-- [[profile/Profile]]
